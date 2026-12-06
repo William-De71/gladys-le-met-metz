@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email
+TAMM,LE MET',https://lemet.fr,Europe/Paris,FR,0.800.00.29.38,https://services.lemet.fr/fr/billetterie,contact@lemet.fr

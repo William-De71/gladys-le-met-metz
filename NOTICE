@@ -1,0 +1,19 @@
+Gladys Le Met' Metz integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS) and the real-time trip updates (GTFS-RT) come from the
+open data of Le Met', the public transport network of the Eurométropole de
+Metz (network run by the SEMOP TEM, Transports de l'Eurométropole de Metz),
+published on
+https://transport.data.gouv.fr/datasets/fichiers-gtfs-eurometropole-de-metz
+(files served by data.lemet.fr and proxy.transport.data.gouv.fr) under the
+Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Le Met',
+Eurométropole de Metz. The widgets show the source (Le Met') and the time of
+each reading. The files under test/fixtures are extracts of these data, kept
+under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+Le Met', the SEMOP TEM, Keolis or the Eurométropole de Metz.
